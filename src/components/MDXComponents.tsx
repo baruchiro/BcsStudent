@@ -1,5 +1,6 @@
 import CalBooker from '@/components/CalBooker'
 import N8nDemo from '@/components/N8nDemo'
+import TweetEmbed from '@/components/TweetEmbed'
 import YouTubeShort from '@/components/YouTubeShort'
 import type { MDXComponents } from 'mdx/types'
 import BlogNewsletterForm from 'pliny/ui/BlogNewsletterForm'
@@ -21,4 +22,5 @@ export const components: MDXComponents = {
   N8nDemo,
   CalBooker,
   YouTubeShort,
+  TweetEmbed,
 }
