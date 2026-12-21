@@ -51,23 +51,30 @@ export default function TweetEmbed({ id }: Props) {
   const [loaded, setLoaded] = useState(false)
 
   useEffect(() => {
-    const el = ref.current
-    if (!el) return
+    const host = ref.current
+    // Wait until next-themes knows the theme, so the tweet isn't rendered twice.
+    if (!host || !resolvedTheme) return
+    // Each run renders into its own container, so a late createTweet from a
+    // previous run can't add a duplicate next to the current one.
+    const el = document.createElement('div')
+    host.appendChild(el)
     let cancelled = false
-    el.innerHTML = ''
     setLoaded(false)
     loadWidgets()
       .then((twttr) =>
-        twttr.widgets.createTweet(id, el, {
-          align: 'center',
-          dnt: true,
-          theme: resolvedTheme === 'dark' ? 'dark' : 'light',
-        })
+        cancelled
+          ? undefined
+          : twttr.widgets.createTweet(id, el, {
+              align: 'center',
+              dnt: true,
+              theme: resolvedTheme === 'dark' ? 'dark' : 'light',
+            })
       )
       .then((tweet) => !cancelled && setLoaded(Boolean(tweet)))
       .catch(() => undefined)
     return () => {
       cancelled = true
+      el.remove()
     }
   }, [id, resolvedTheme])
 
