@@ -8,6 +8,7 @@ interface Props {
   id: string
 }
 
+// Minimal types for X's widgets.js API (X doesn't publish types or a React component).
 interface Twttr {
   widgets: {
     createTweet: (
@@ -24,7 +25,8 @@ declare global {
   }
 }
 
-// Official X embed, rendered in the browser. Falls back to a plain link if it can't load.
+// Renders a tweet with X's documented JS API (twttr.widgets.createTweet).
+// Falls back to a plain link if widgets.js can't load.
 export default function TweetEmbed({ id }: Props) {
   const ref = useRef<HTMLDivElement>(null)
   const { resolvedTheme } = useTheme()
