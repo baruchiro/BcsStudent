@@ -21,7 +21,7 @@ type: Blog
 
 ### [**Github**](https://education.github.com/pack/redeem/github)
 
-השימוש בגיטהב הוזכר בפוסט על [קוד פתוח](/tags/open-source). גיטהאב מציעים חשבון לסטודנטים, שמאפשר בעיקר לפתוח פרויקטים פרטיים (שלא חשופים לכולם) ללא הגבלה.
+השימוש בגיטהב הוזכר בפוסט על [קוד פתוח](/blog/open-source). גיטהאב מציעים חשבון לסטודנטים, שמאפשר בעיקר לפתוח פרויקטים פרטיים (שלא חשופים לכולם) ללא הגבלה.
 
 [![](/static/images/free-dev-tools/Octocat.png)](https://education.github.com/pack/redeem/github)
 
