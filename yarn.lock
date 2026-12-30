@@ -2916,41 +2916,41 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@intlify/core-base@npm:11.4.19":
-  version: 11.4.19
-  resolution: "@intlify/core-base@npm:11.4.19"
+"@intlify/core-base@npm:11.7.3":
+  version: 11.7.3
+  resolution: "@intlify/core-base@npm:11.7.3"
   dependencies:
-    "@intlify/devtools-types": 11.4.19
-    "@intlify/message-compiler": 11.4.19
-    "@intlify/shared": 11.4.19
-  checksum: b75b93a325fcadb646230d8be51a30c7b4a84db5ef44a2e7a86be3442056cfce8fcf7d2d76c79d0804e2ef9f07a1c86564c588fe9ef754aa218d59bcdbe8c335
+    "@intlify/devtools-types": 11.7.3
+    "@intlify/message-compiler": 11.7.3
+    "@intlify/shared": 11.7.3
+  checksum: 7b6042ba804bb730218950a9cfe34adae845260da12533ef8422eb2b9192c7e07adf0c6c77f693d004212a2fd33b6565f347989e70ee5ca7e1542f24635f7c7d
   languageName: node
   linkType: hard
 
-"@intlify/devtools-types@npm:11.4.19":
-  version: 11.4.19
-  resolution: "@intlify/devtools-types@npm:11.4.19"
+"@intlify/devtools-types@npm:11.7.3":
+  version: 11.7.3
+  resolution: "@intlify/devtools-types@npm:11.7.3"
   dependencies:
-    "@intlify/core-base": 11.4.19
-    "@intlify/shared": 11.4.19
-  checksum: 5663acc2abb9d50bccd3c75c85072c9c370189d8c329edbcaea8d093937ac86f835fd49143f9b625a9dcf8a5ee7caca8881de50294d616e52f6703faa3316767
+    "@intlify/core-base": 11.7.3
+    "@intlify/shared": 11.7.3
+  checksum: 6df340978f2ed89d7870460f1f3f0edc0a2690e1dfce2c405510cfb79fac6b0ed260f6e5020a7983529b77e6d99e36926bd7a4a7029a5412073a49edf46a806b
   languageName: node
   linkType: hard
 
-"@intlify/message-compiler@npm:11.4.19":
-  version: 11.4.19
-  resolution: "@intlify/message-compiler@npm:11.4.19"
+"@intlify/message-compiler@npm:11.7.3":
+  version: 11.7.3
+  resolution: "@intlify/message-compiler@npm:11.7.3"
   dependencies:
-    "@intlify/shared": 11.4.19
-    source-map-js: ^1.0.2
-  checksum: 22d12d98cd9d2c4256053b3cdfe0e492c23bad243d50289b0db5ca3dcf43768603fbd6ad6a211824b2db8202a9c74a349a4bf2bf67eef1b01c30afcf9d8f65e2
+    "@intlify/shared": 11.7.3
+    source-map-js: ^1.2.2
+  checksum: 6244d871ec74c5a40fbb7404b787b5f428a81b89b378a7093f81aafd28afe10c0a4f1fee2d15a95e28f92b5b59fe8f6109783e9d31f50d5fdd019d23b0fdf937
   languageName: node
   linkType: hard
 
-"@intlify/shared@npm:11.4.19":
-  version: 11.4.19
-  resolution: "@intlify/shared@npm:11.4.19"
-  checksum: 5d80fc1112266632a6d1d093d8d40e6fcd1d6e702c752706d02819ad78841ac963f7f3fb0e058cd9df312eb84de58f20cfd92f35c16f599d21ce0ab054172662
+"@intlify/shared@npm:11.7.3":
+  version: 11.7.3
+  resolution: "@intlify/shared@npm:11.7.3"
+  checksum: 6fa5e93cb2dfce8867375f57ad5e0d8d80a77c68ef23fa42f2dbbf04f2d9485440b6197f934c9f214eb3b9e5403f2288276b01270e2500de9592878326285ad3
   languageName: node
   linkType: hard
 
@@ -3491,10 +3491,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@next/env@npm:15.5.28":
-  version: 15.5.28
-  resolution: "@next/env@npm:15.5.28"
-  checksum: e6ab19d58195775295bb39b2a193f370a455a3d0a43017dd9b99712d61885f2363ac5b627245e25c59405afa9dee462156d8fd175b634f433501d91193ae978c
+"@next/env@npm:15.5.29":
+  version: 15.5.29
+  resolution: "@next/env@npm:15.5.29"
+  checksum: afe5cb023dac92be1b963a2470f9494abbf700c6dd6afa41441140422e93061e4fce5e543dcf50edf39c5275965997bdd544602dd139db73361000c368c3346f
   languageName: node
   linkType: hard
 
@@ -3507,58 +3507,58 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@next/swc-darwin-arm64@npm:15.5.28":
-  version: 15.5.28
-  resolution: "@next/swc-darwin-arm64@npm:15.5.28"
+"@next/swc-darwin-arm64@npm:15.5.29":
+  version: 15.5.29
+  resolution: "@next/swc-darwin-arm64@npm:15.5.29"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@next/swc-darwin-x64@npm:15.5.28":
-  version: 15.5.28
-  resolution: "@next/swc-darwin-x64@npm:15.5.28"
+"@next/swc-darwin-x64@npm:15.5.29":
+  version: 15.5.29
+  resolution: "@next/swc-darwin-x64@npm:15.5.29"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@next/swc-linux-arm64-gnu@npm:15.5.28":
-  version: 15.5.28
-  resolution: "@next/swc-linux-arm64-gnu@npm:15.5.28"
+"@next/swc-linux-arm64-gnu@npm:15.5.29":
+  version: 15.5.29
+  resolution: "@next/swc-linux-arm64-gnu@npm:15.5.29"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@next/swc-linux-arm64-musl@npm:15.5.28":
-  version: 15.5.28
-  resolution: "@next/swc-linux-arm64-musl@npm:15.5.28"
+"@next/swc-linux-arm64-musl@npm:15.5.29":
+  version: 15.5.29
+  resolution: "@next/swc-linux-arm64-musl@npm:15.5.29"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@next/swc-linux-x64-gnu@npm:15.5.28":
-  version: 15.5.28
-  resolution: "@next/swc-linux-x64-gnu@npm:15.5.28"
+"@next/swc-linux-x64-gnu@npm:15.5.29":
+  version: 15.5.29
+  resolution: "@next/swc-linux-x64-gnu@npm:15.5.29"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@next/swc-linux-x64-musl@npm:15.5.28":
-  version: 15.5.28
-  resolution: "@next/swc-linux-x64-musl@npm:15.5.28"
+"@next/swc-linux-x64-musl@npm:15.5.29":
+  version: 15.5.29
+  resolution: "@next/swc-linux-x64-musl@npm:15.5.29"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@next/swc-win32-arm64-msvc@npm:15.5.28":
-  version: 15.5.28
-  resolution: "@next/swc-win32-arm64-msvc@npm:15.5.28"
+"@next/swc-win32-arm64-msvc@npm:15.5.29":
+  version: 15.5.29
+  resolution: "@next/swc-win32-arm64-msvc@npm:15.5.29"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@next/swc-win32-x64-msvc@npm:15.5.28":
-  version: 15.5.28
-  resolution: "@next/swc-win32-x64-msvc@npm:15.5.28"
+"@next/swc-win32-x64-msvc@npm:15.5.29":
+  version: 15.5.29
+  resolution: "@next/swc-win32-x64-msvc@npm:15.5.29"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -5412,7 +5412,7 @@ __metadata:
     husky: ^9.1.7
     image-size: 2.0.3
     lint-staged: ^13.0.0
-    next: 15.5.28
+    next: 15.5.29
     next-contentlayer2: 0.5.8
     next-themes: ^0.2.1
     pliny: 0.4.0
@@ -6604,13 +6604,13 @@ __metadata:
   linkType: hard
 
 "cross-spawn@npm:^7.0.1, cross-spawn@npm:^7.0.2, cross-spawn@npm:^7.0.3, cross-spawn@npm:^7.0.6":
-  version: 7.0.6
-  resolution: "cross-spawn@npm:7.0.6"
+  version: 7.1.2
+  resolution: "cross-spawn@npm:7.1.2"
   dependencies:
     path-key: ^3.1.0
     shebang-command: ^2.0.0
     which: ^2.0.1
-  checksum: 8d306efacaf6f3f60e0224c287664093fa9185680b2d195852ba9a863f85d02dcc737094c6e512175f8ee0161f9b87c73c6826034c2422e39de7d6569cf4503b
+  checksum: 9ec12ad4100a390e5601f71797cc8fce29ce070e143adae9b08f0bd36a8159b5f10a341d425e35e5ed1c8eb1340b1cf7efeb7eaa01ef5f69aade700d8c3ad356
   languageName: node
   linkType: hard
 
@@ -6765,15 +6765,6 @@ __metadata:
   version: 1.2.1
   resolution: "debounce@npm:1.2.1"
   checksum: 682a89506d9e54fb109526f4da255c5546102fbb8e3ae75eef3b04effaf5d4853756aee97475cd4650641869794e44f410eeb20ace2b18ea592287ab2038519e
-  languageName: node
-  linkType: hard
-
-"debug@npm:2":
-  version: 2.6.9
-  resolution: "debug@npm:2.6.9"
-  dependencies:
-    ms: 2.0.0
-  checksum: d2f51589ca66df60bf36e1fa6e4386b318c3f1e06772280eea5b1ae9fd3d05e9c2b7fd8a7d862457d00853c75b00451aa2d7459b924629ee385287a650f58fe6
   languageName: node
   linkType: hard
 
@@ -9075,9 +9066,9 @@ __metadata:
   linkType: hard
 
 "http-cache-semantics@npm:^4.1.1":
-  version: 4.2.0
-  resolution: "http-cache-semantics@npm:4.2.0"
-  checksum: 7a7246ddfce629f96832791176fd643589d954e6f3b49548dadb4290451961237fab8fcea41cd2008fe819d95b41c1e8b97f47d088afc0a1c81705287b4ddbcc
+  version: 4.3.0
+  resolution: "http-cache-semantics@npm:4.3.0"
+  checksum: ca72a39d6a1a45b1cb1ddb37c9bac9ce69737a20e2f37cbf9866198424c370686c0bb19f125813e15da256a2f9d526a0fdfc7236b1f078826f2742ab95c93040
   languageName: node
   linkType: hard
 
@@ -11360,13 +11351,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ms@npm:2.0.0":
-  version: 2.0.0
-  resolution: "ms@npm:2.0.0"
-  checksum: 0e6a22b8b746d2e0b65a430519934fefd41b6db0682e3477c10f60c76e947c4c0ad06f63ffdf1d78d335f83edee8c0aa928aa66a36c7cd95b69b26f468d527f4
-  languageName: node
-  linkType: hard
-
 "ms@npm:2.1.2":
   version: 2.1.2
   resolution: "ms@npm:2.1.2"
@@ -11526,19 +11510,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"next@npm:15.5.28":
-  version: 15.5.28
-  resolution: "next@npm:15.5.28"
+"next@npm:15.5.29":
+  version: 15.5.29
+  resolution: "next@npm:15.5.29"
   dependencies:
-    "@next/env": 15.5.28
-    "@next/swc-darwin-arm64": 15.5.28
-    "@next/swc-darwin-x64": 15.5.28
-    "@next/swc-linux-arm64-gnu": 15.5.28
-    "@next/swc-linux-arm64-musl": 15.5.28
-    "@next/swc-linux-x64-gnu": 15.5.28
-    "@next/swc-linux-x64-musl": 15.5.28
-    "@next/swc-win32-arm64-msvc": 15.5.28
-    "@next/swc-win32-x64-msvc": 15.5.28
+    "@next/env": 15.5.29
+    "@next/swc-darwin-arm64": 15.5.29
+    "@next/swc-darwin-x64": 15.5.29
+    "@next/swc-linux-arm64-gnu": 15.5.29
+    "@next/swc-linux-arm64-musl": 15.5.29
+    "@next/swc-linux-x64-gnu": 15.5.29
+    "@next/swc-linux-x64-musl": 15.5.29
+    "@next/swc-win32-arm64-msvc": 15.5.29
+    "@next/swc-win32-x64-msvc": 15.5.29
     "@swc/helpers": 0.5.15
     caniuse-lite: ^1.0.30001579
     postcss: 8.4.31
@@ -11581,7 +11565,7 @@ __metadata:
       optional: true
   bin:
     next: dist/bin/next
-  checksum: de5053e364634b92a441a9e4c577b63b1304bd3e80f64e3db7d75e7351e5d2d190f01c5281affb3248a8851237b5690693046f39489fd1c0b6f39f302e6511b5
+  checksum: 7386a86d3277ff84a576a459b8bc3162d3c0cafe9608ff1e49680c737435d7e1f9eb33d9550a9ff1bd9fcd2229da9e3ab2997660a1d4f3cd037dd43d359dfc4f
   languageName: node
   linkType: hard
 
@@ -12406,13 +12390,12 @@ __metadata:
   linkType: hard
 
 "probe-image-size@npm:^7.2.3":
-  version: 7.4.0
-  resolution: "probe-image-size@npm:7.4.0"
+  version: 7.6.0
+  resolution: "probe-image-size@npm:7.6.0"
   dependencies:
     lodash.merge: ^4.6.2
     needle: ^2.5.2
-    stream-parser: ~0.3.1
-  checksum: 10e0bab1d541ec9c96d2622ea68746ffdffc0ce23f1cb004e704b39bd0e6c5c0d0b6198a8d79bf78bee3f88de4f0f1785ef1141891ba55ec3c97a32933ee1385
+  checksum: ce87babb311a41e8804bbd88a9c3becdcfac29a91fd9a1e7b1ae8a87ef9a2bdf3f1cf35d31984fab6fc5c724f41ab86b02a670322ed3a11e1cb1b7561533db67
   languageName: node
   linkType: hard
 
@@ -12598,8 +12581,8 @@ __metadata:
   linkType: hard
 
 "protobufjs@npm:^7.2.2, protobufjs@npm:^7.5.5":
-  version: 7.6.5
-  resolution: "protobufjs@npm:7.6.5"
+  version: 7.6.6
+  resolution: "protobufjs@npm:7.6.6"
   dependencies:
     "@protobufjs/aspromise": ^1.1.2
     "@protobufjs/base64": ^1.1.2
@@ -12612,7 +12595,7 @@ __metadata:
     "@protobufjs/utf8": ^1.1.1
     "@types/node": ">=13.7.0"
     long: ^5.3.2
-  checksum: 6d3f18324942f8cabf003b68b81a445e8089a3f89cfae227feedbe4bfe8aea8629f6332cbe6176842cbe645704e4a25d4773b55c3b63d923034b3e6b4eacbb78
+  checksum: 30945587dd26d648efb444b9357f6625ef5157863171d5ccf9c7c030dcd41827ed9c8ba1dbea7e801c6b661fce3af57b4f752aac6b734ef939bc3b8258caa5b6
   languageName: node
   linkType: hard
 
@@ -14151,15 +14134,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stream-parser@npm:~0.3.1":
-  version: 0.3.1
-  resolution: "stream-parser@npm:0.3.1"
-  dependencies:
-    debug: 2
-  checksum: 4d86ff8cffe7c7587dc91433fff9dce38a93ea7e9f47560055addc81eae6b6befab22b75643ce539faf325fe2b17d371778242566bed086e75f6cffb1e76c06c
-  languageName: node
-  linkType: hard
-
 "string-argv@npm:0.3.2":
   version: 0.3.2
   resolution: "string-argv@npm:0.3.2"
@@ -15245,16 +15219,16 @@ __metadata:
   linkType: hard
 
 "vue-i18n@npm:^11.4.4":
-  version: 11.4.19
-  resolution: "vue-i18n@npm:11.4.19"
+  version: 11.7.3
+  resolution: "vue-i18n@npm:11.7.3"
   dependencies:
-    "@intlify/core-base": 11.4.19
-    "@intlify/devtools-types": 11.4.19
-    "@intlify/shared": 11.4.19
+    "@intlify/core-base": 11.7.3
+    "@intlify/devtools-types": 11.7.3
+    "@intlify/shared": 11.7.3
     "@vue/devtools-api": ^6.5.0
   peerDependencies:
     vue: ^3.0.0
-  checksum: a24d6801ea24a8e09e0c5521d34f0cd9beffd90acb387c129e0e73ef269209f1b7f08370c17006db705eff7fe914fda743008f7c3bc3e824ae18d8049119f4a5
+  checksum: 12255c30bb37f8283e515e1b193579b98f9499dc2d4f9206ecff7756e220cc620059d5aaf6bdac0c1d9a126d80739ddf11ccdf313265e32e288f557a411a6608
   languageName: node
   linkType: hard
 
@@ -15501,8 +15475,8 @@ __metadata:
   linkType: hard
 
 "ws@npm:^7.3.1":
-  version: 7.5.11
-  resolution: "ws@npm:7.5.11"
+  version: 7.5.16
+  resolution: "ws@npm:7.5.16"
   peerDependencies:
     bufferutil: ^4.0.1
     utf-8-validate: ^5.0.2
@@ -15511,7 +15485,7 @@ __metadata:
       optional: true
     utf-8-validate:
       optional: true
-  checksum: 3f32457a6019e6875cc0c2a037d4b4789da22a55b7be278e78845ec7614d28eaab9b36994cfdf9a18a48fe02f11c496168354b96b6ce202f65fe414cdf96f08c
+  checksum: ffad66836e652075a5f097e0a8dba2ef742665150b29ea59b4af96e7bfd47fdd8536e24922cc556771d554b1b01dc3ad884d0033d0240df44c404294693bcb0a
   languageName: node
   linkType: hard
 
